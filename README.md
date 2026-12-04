@@ -1,2 +1,6 @@
-# firecode-dev-connect-test
-Coding interview solutions: data structures and algorithms.
+# Coding Interview Solutions
+
+## Solved problems
+
+| Problem | Pattern | Difficulty | Language | Solution |
+|---|---|---|---|---|
