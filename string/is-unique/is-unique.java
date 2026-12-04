@@ -4,7 +4,7 @@
 import java.util.HashSet;
 import java.util.Set;
 
-// desk
+// phone
 public class Solution {
   public boolean areAllAsciiCharactersUnique(String str) {
     Set<Character> seen = new HashSet<>();
