@@ -4,13 +4,11 @@
 import java.util.HashSet;
 import java.util.Set;
 
-// phone
 public class Solution {
   public boolean areAllAsciiCharactersUnique(String str) {
+    if (str == null) return true;
     Set<Character> seen = new HashSet<>();
-    for (char c : str.toCharArray()) {
-      if (!seen.add(c)) return false;
-    }
+    for (char c : str.toCharArray()) { if (!seen.add(c)) return false; }
     return true;
   }
 }
