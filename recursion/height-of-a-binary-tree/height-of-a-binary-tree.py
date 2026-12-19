@@ -7,4 +7,6 @@ class Solution:
     def get_height(self, root: TreeNode) -> int:
         if root is None:
             return 0
-        return 1 + max(self.get_height(root.left), self.get_height(root.right))
+        left = self.get_height(root.left)
+        right = self.get_height(root.right)
+        return 1 + max(left, right)
