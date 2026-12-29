@@ -8,5 +8,6 @@
 | [Two Sum](https://firecode.io/solutions/two-sum?ref=gh) | Array | Easy | Java | [two-sum.java](array/two-sum/two-sum.java) |
 | [Backspace-Enhanced String Comparison](https://firecode.io/problems/py/backspace-enhanced-string-comparison?ref=gh) | Simulation | Easy | Python | [backspace-enhanced-string-comparison.py](simulation/backspace-enhanced-string-comparison/backspace-enhanced-string-comparison.py) |
 | [Is Unique](https://firecode.io/firelogs/problems/1-unique-characters-in-an-ascii-string?ref=gh) | String | Easy | Java | [is-unique.java](string/is-unique/is-unique.java) |
+| [The Next Permutation](https://firecode.io/firelogs/problems/178-the-next-permutation?ref=gh) | Two pointers | Medium | Python | [the-next-permutation.py](two-pointers/the-next-permutation/the-next-permutation.py) |
 
 <sub>Problems sourced from [Firecode](https://firecode.io/?ref=gh)</sub>
