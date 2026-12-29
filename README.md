@@ -18,6 +18,7 @@
 | [Backspace-Enhanced String Comparison](https://firecode.io/problems/py/backspace-enhanced-string-comparison?ref=gh) | Simulation | Easy | Python | [backspace-enhanced-string-comparison.py](simulation/backspace-enhanced-string-comparison/backspace-enhanced-string-comparison.py) |
 | [Is Unique](https://firecode.io/firelogs/problems/1-unique-characters-in-an-ascii-string?ref=gh) | String | Easy | Java | [is-unique.java](string/is-unique/is-unique.java) |
 | [Shared Prefix Finder](https://firecode.io/firelogs/problems/161-shared-prefix-finder?ref=gh) | Trie | Easy | Python | [shared-prefix-finder.py](trie/shared-prefix-finder/shared-prefix-finder.py) |
+| [Palindrome Linked List](https://firecode.io/firelogs/problems/53-palindrome-linked-list?ref=gh) | Two pointers | Medium | Python | [palindrome-linked-list.py](two-pointers/palindrome-linked-list/palindrome-linked-list.py) |
 | [The Next Permutation](https://firecode.io/firelogs/problems/178-the-next-permutation?ref=gh) | Two pointers | Medium | Python | [the-next-permutation.py](two-pointers/the-next-permutation/the-next-permutation.py) |
 
 <sub>Problems sourced from [Firecode](https://firecode.io/?ref=gh)</sub>
