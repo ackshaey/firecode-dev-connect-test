@@ -6,6 +6,7 @@
 |---|---|---|---|---|
 | [Best Time to Buy and Sell Stock](https://firecode.io/solutions/best-time-to-buy-and-sell-stock?ref=gh) | Array | Easy | Python | [best-time-to-buy-and-sell-stock.py](array/best-time-to-buy-and-sell-stock/best-time-to-buy-and-sell-stock.py) |
 | [Two Sum](https://firecode.io/solutions/two-sum?ref=gh) | Array | Easy | Java | [two-sum.java](array/two-sum/two-sum.java) |
+| [Fastest Route to Food](https://firecode.io/problems/py/fastest-route-to-food?ref=gh) | Graph traversal | Easy | Python | [fastest-route-to-food.py](graph-traversal/fastest-route-to-food/fastest-route-to-food.py) |
 | [Sudoku Board Integrity Check](https://firecode.io/firelogs/problems/183-sudoku-board-integrity-check?ref=gh) | Matrix | Easy | Python | [sudoku-board-integrity-check.py](matrix/sudoku-board-integrity-check/sudoku-board-integrity-check.py) |
 | [Backspace-Enhanced String Comparison](https://firecode.io/problems/py/backspace-enhanced-string-comparison?ref=gh) | Simulation | Easy | Python | [backspace-enhanced-string-comparison.py](simulation/backspace-enhanced-string-comparison/backspace-enhanced-string-comparison.py) |
 | [Is Unique](https://firecode.io/firelogs/problems/1-unique-characters-in-an-ascii-string?ref=gh) | String | Easy | Java | [is-unique.java](string/is-unique/is-unique.java) |
