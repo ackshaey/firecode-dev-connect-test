@@ -8,6 +8,7 @@
 | [Two Sum](https://firecode.io/solutions/two-sum?ref=gh) | Array | Easy | Java | [two-sum.java](array/two-sum/two-sum.java) |
 | [Fastest Route to Food](https://firecode.io/problems/py/fastest-route-to-food?ref=gh) | Graph traversal | Easy | Python | [fastest-route-to-food.py](graph-traversal/fastest-route-to-food/fastest-route-to-food.py) |
 | [Root-to-Leaf Sum Paths](https://firecode.io/problems/py/root-to-leaf-sum-paths?ref=gh) | Graph traversal | Medium | Python | [root-to-leaf-sum-paths.py](graph-traversal/root-to-leaf-sum-paths/root-to-leaf-sum-paths.py) |
+| [Linked List Index Parity Reorder](https://firecode.io/problems/py/linked-list-index-parity-reorder?ref=gh) | Linked list | Easy | Python | [linked-list-index-parity-reorder.py](linked-list/linked-list-index-parity-reorder/linked-list-index-parity-reorder.py) |
 | [Sudoku Board Integrity Check](https://firecode.io/firelogs/problems/183-sudoku-board-integrity-check?ref=gh) | Matrix | Easy | Python | [sudoku-board-integrity-check.py](matrix/sudoku-board-integrity-check/sudoku-board-integrity-check.py) |
 | [Backspace-Enhanced String Comparison](https://firecode.io/problems/py/backspace-enhanced-string-comparison?ref=gh) | Simulation | Easy | Python | [backspace-enhanced-string-comparison.py](simulation/backspace-enhanced-string-comparison/backspace-enhanced-string-comparison.py) |
 | [Is Unique](https://firecode.io/firelogs/problems/1-unique-characters-in-an-ascii-string?ref=gh) | String | Easy | Java | [is-unique.java](string/is-unique/is-unique.java) |
