@@ -47,5 +47,6 @@
 | [Palindrome Linked List](https://firecode.io/firelogs/problems/53-palindrome-linked-list?ref=gh) | Two pointers | Medium | Python | [palindrome-linked-list.py](two-pointers/palindrome-linked-list/palindrome-linked-list.py) |
 | [Partition Labels](https://firecode.io/problems/py/partition-labels?ref=gh) | Two pointers | Medium | Python | [partition-labels.py](two-pointers/partition-labels/partition-labels.py) |
 | [The Next Permutation](https://firecode.io/firelogs/problems/178-the-next-permutation?ref=gh) | Two pointers | Medium | Python | [the-next-permutation.py](two-pointers/the-next-permutation/the-next-permutation.py) |
+| [Triad Sum Nearest Target](https://firecode.io/firelogs/problems/163-triad-sum-nearest-target?ref=gh) | Two pointers | Medium | Python | [triad-sum-nearest-target.py](two-pointers/triad-sum-nearest-target/triad-sum-nearest-target.py) |
 
 <sub>Problems sourced from [Firecode](https://firecode.io/?ref=gh)</sub>
