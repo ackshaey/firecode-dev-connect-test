@@ -19,7 +19,9 @@ class Solution:
             if grid[r][c] == "#":
                 return steps
             for nr, nc in ((r + 1, c), (r - 1, c), (r, c + 1), (r, c - 1)):
-                if 0 <= nr < rows and 0 <= nc < cols and grid[nr][nc] != "X" and (nr, nc) not in visited:
+                if (0 <= nr < rows and 0 <= nc < cols
+                        and grid[nr][nc] != "X"
+                        and (nr, nc) not in visited):
                     visited.add((nr, nc))
                     queue.append((nr, nc, steps + 1))
         return -1
