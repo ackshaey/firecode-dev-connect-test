@@ -13,7 +13,8 @@ class Solution:
                 solutions.append(board[:])
                 return
             for col in range(n):
-                if col in columns or row - col in down_right or row + col in down_left:
+                if (col in columns or row - col in down_right
+                        or row + col in down_left):
                     continue
                 columns.add(col)
                 down_right.add(row - col)
