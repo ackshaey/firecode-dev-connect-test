@@ -28,6 +28,7 @@
 | [Max Value in Shifting Window](https://firecode.io/problems/py/max-value-in-shifting-window?ref=gh) | Sliding window | Hard | Python | [max-value-in-shifting-window.py](sliding-window/max-value-in-shifting-window/max-value-in-shifting-window.py) |
 | [Is Unique](https://firecode.io/firelogs/problems/1-unique-characters-in-an-ascii-string?ref=gh) | String | Easy | Java | [is-unique.java](string/is-unique/is-unique.java) |
 | [Shared Prefix Finder](https://firecode.io/firelogs/problems/161-shared-prefix-finder?ref=gh) | Trie | Easy | Python | [shared-prefix-finder.py](trie/shared-prefix-finder/shared-prefix-finder.py) |
+| [Find Pair Indices in Sorted Array](https://firecode.io/firelogs/problems/314-find-pair-indices-in-sorted-array?ref=gh) | Two pointers | Easy | Python | [find-pair-indices-in-sorted-array.py](two-pointers/find-pair-indices-in-sorted-array/find-pair-indices-in-sorted-array.py) |
 | [Palindrome Linked List](https://firecode.io/firelogs/problems/53-palindrome-linked-list?ref=gh) | Two pointers | Medium | Python | [palindrome-linked-list.py](two-pointers/palindrome-linked-list/palindrome-linked-list.py) |
 | [Partition Labels](https://firecode.io/problems/py/partition-labels?ref=gh) | Two pointers | Medium | Python | [partition-labels.py](two-pointers/partition-labels/partition-labels.py) |
 | [The Next Permutation](https://firecode.io/firelogs/problems/178-the-next-permutation?ref=gh) | Two pointers | Medium | Python | [the-next-permutation.py](two-pointers/the-next-permutation/the-next-permutation.py) |
