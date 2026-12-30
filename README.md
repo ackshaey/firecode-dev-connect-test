@@ -6,6 +6,7 @@
 |---|---|---|---|---|
 | [Best Time to Buy and Sell Stock](https://firecode.io/solutions/best-time-to-buy-and-sell-stock?ref=gh) | Array | Easy | Python | [best-time-to-buy-and-sell-stock.py](array/best-time-to-buy-and-sell-stock/best-time-to-buy-and-sell-stock.py) |
 | [Two Sum](https://firecode.io/solutions/two-sum?ref=gh) | Array | Easy | Java | [two-sum.java](array/two-sum/two-sum.java) |
+| [Distinct Sum Combinations](https://firecode.io/firelogs/problems/187-distinct-sum-combinations?ref=gh) | Backtracking | Medium | Python | [distinct-sum-combinations.py](backtracking/distinct-sum-combinations/distinct-sum-combinations.py) |
 | [Expression Target Count](https://firecode.io/problems/py/expression-target-count?ref=gh) | Backtracking | Medium | Python | [expression-target-count.py](backtracking/expression-target-count/expression-target-count.py) |
 | [Power Set Generation With Dupes](https://firecode.io/problems/py/power-set-generation-with-dupes?ref=gh) | Backtracking | Medium | Python | [power-set-generation-with-dupes.py](backtracking/power-set-generation-with-dupes/power-set-generation-with-dupes.py) |
 | [N-Queens](https://firecode.io/firelogs/problems/198-queens-always-play-nice?ref=gh) | Backtracking | Hard | Python | [n-queens.py](backtracking/n-queens/n-queens.py) |
