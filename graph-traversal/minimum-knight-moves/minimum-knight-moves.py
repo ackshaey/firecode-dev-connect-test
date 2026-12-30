@@ -5,7 +5,8 @@ from collections import deque
 
 class Solution:
     def min_knight_moves(self, x: int, y: int) -> int:
-        jumps = [(1, 2), (2, 1), (2, -1), (1, -2), (-1, -2), (-2, -1), (-2, 1), (-1, 2)]
+        jumps = [(1, 2), (2, 1), (2, -1), (1, -2),
+                 (-1, -2), (-2, -1), (-2, 1), (-1, 2)]
         distance = {(0, 0): 0}
         queue = deque([(0, 0)])
         while queue:
