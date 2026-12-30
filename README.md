@@ -7,6 +7,7 @@
 | [Best Time to Buy and Sell Stock](https://firecode.io/solutions/best-time-to-buy-and-sell-stock?ref=gh) | Array | Easy | Python | [best-time-to-buy-and-sell-stock.py](array/best-time-to-buy-and-sell-stock/best-time-to-buy-and-sell-stock.py) |
 | [Two Sum](https://firecode.io/solutions/two-sum?ref=gh) | Array | Easy | Java | [two-sum.java](array/two-sum/two-sum.java) |
 | [N-Queens](https://firecode.io/firelogs/problems/198-queens-always-play-nice?ref=gh) | Backtracking | Hard | Python | [n-queens.py](backtracking/n-queens/n-queens.py) |
+| [Matrix Target Locator](https://firecode.io/problems/py/matrix-target-locator?ref=gh) | Binary search | Easy | Python | [matrix-target-locator.py](binary-search/matrix-target-locator/matrix-target-locator.py) |
 | [Unique Lone Integer](https://firecode.io/firelogs/problems/283-unique-lone-integer?ref=gh) | Bit manipulation | Easy | Python | [unique-lone-integer.py](bit-manipulation/unique-lone-integer/unique-lone-integer.py) |
 | [Linked List Ascend Sort](https://firecode.io/problems/py/linked-list-ascend-sort?ref=gh) | Divide and conquer | Medium | Python | [linked-list-ascend-sort.py](divide-and-conquer/linked-list-ascend-sort/linked-list-ascend-sort.py) |
 | [Central Median from Dual Sorted Lists](https://firecode.io/firelogs/problems/151-central-median-from-dual-sorted-lists?ref=gh) | Divide and conquer | Hard | Python | [central-median-from-dual-sorted-lists.py](divide-and-conquer/central-median-from-dual-sorted-lists/central-median-from-dual-sorted-lists.py) |
